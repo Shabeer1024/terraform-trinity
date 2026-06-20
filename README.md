@@ -11,7 +11,6 @@
 [![IaC](https://img.shields.io/badge/Infrastructure-as--Code-2DD4BF)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-![Trinity architecture](docs/trinity-architecture.png)
 
 </div>
 
