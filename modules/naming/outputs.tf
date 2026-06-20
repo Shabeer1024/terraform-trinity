@@ -1,9 +1,9 @@
 output "prefix" {
-  description = "Deterministic name prefix, e.g. acme-prod. Append the component yourself: \"${var.project}-vnet\"."
+  description = "Resource name prefix, e.g. myapp-prod."
   value       = local.prefix
 }
 
 output "tags" {
-  description = "Canonical tag set for everything in this environment."
+  description = "Tag set applied to all resources."
   value       = local.tags
 }

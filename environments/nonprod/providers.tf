@@ -11,11 +11,8 @@ terraform {
 
 provider "azurerm" {
   features {}
-  # subscription_id = "..."   # set via ARM_SUBSCRIPTION_ID or here
 }
 
-# Declared here so each environment root has its own variable surface, even
-# though the values come from terraform.tfvars.
 variable "project" {
   type    = string
   default = "changeme"

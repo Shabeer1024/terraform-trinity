@@ -1,5 +1,5 @@
 output "resource_group" {
-  description = "Name of the resource group for this environment."
+  description = "Name of the resource group."
   value       = module.network.resource_group_name
 }
 
@@ -9,17 +9,11 @@ output "vnet_id" {
 }
 
 output "subnets" {
-  description = "Map of subnet name to address prefix."
+  description = "Subnet name to address prefix mapping."
   value       = module.network.subnet_cidrs
 }
 
 output "tags" {
-  description = "The canonical tag set applied to everything in this stack."
+  description = "Tags applied to all resources in this environment."
   value       = module.naming.tags
-}
-
-# Run `terraform output banner` any time you forget where you are.
-output "banner" {
-  description = "You are here."
-  value       = module.banner.banner
 }
